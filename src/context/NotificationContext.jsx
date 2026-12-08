@@ -6,7 +6,7 @@ import {
 } from "react";
 import { useAuth } from "./AuthContext";
 const NotificationContext = createContext(null);
-const API_URL = "http://localhost:5000/api/notifications";
+const API_URL = "https://careertrack-yjhv.onrender.com/api/notifications";
 export function NotificationProvider({ children }) {
     const [notifications, setNotifications] = useState([]);
     const { token, isLoggedIn } = useAuth();
